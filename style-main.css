@@ -1,0 +1,107 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #161616;
+}
+.welcome-head {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: white;
+}
+.dot {
+  color: #06d82e;
+}
+header {
+  max-width: 1350px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+}
+.settings-text {
+  color: white;
+  text-decoration: underline;
+}
+.main-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 5rem;
+}
+.form {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.form input {
+  width: 420px;
+  height: 50px;
+  border-radius: 20px;
+  padding: 1rem 2rem;
+  border: none;
+  background: #2f2f2f;
+  color: whitesmoke;
+}
+.form button {
+  background: white;
+  color: black;
+  padding: 1rem 2rem;
+  border-radius: 24px;
+  border: none;
+}
+.task p {
+  color: white;
+}
+.tasklist {
+  width: 100%;
+  max-width: 580px;
+  margin-top: 2rem;
+}
+
+.task {
+  padding: 0.8rem 2rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.task p {
+  color: white;
+  font-size: 1.1rem;
+}
+.task input {
+  width: 20px;
+  height: 20px;
+  accent-color: #06d82e;
+  border-radius: px;
+}
+.task input:hover {
+  cursor: pointer;
+}
+.tasklist {
+  background-color: #2f2f2f;
+  border-radius: 12px;
+}
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.task i {
+  font-size: 1.2rem;
+  color: white;
+  transition: 200ms linear;
+}
+.task i:hover {
+  color: red;
+  transition: 200ms linear;
+  cursor: pointer;
+}
